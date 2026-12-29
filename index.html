@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal Health OS</title>
+<style>
+body{max-width:44rem;margin:5vh auto;padding:0 1.25rem;font:1.1rem/1.8 system-ui,sans-serif;color:#163832;background:#fafcfb}
+h1{font-size:1.85rem}h2{font-size:1.3rem;margin-top:2rem}a{color:#006050}
+</style>
+</head>
+<body>
+<main>
+<h1>Personal Health OS</h1>
+<p>個人健康管理系統是供本人使用的 Windows 桌面工具。它從 Garmin 取得健康與運動資料，在本機整理每日摘要，並依使用者授權將摘要存到個人 Google Drive。</p>
+<h2>為什麼需要 Google Drive 權限？</h2>
+<p>程式使用 Google Drive 的 <code>drive.file</code> 權限，讀取使用者選取的資料夾與檔案，建立每日摘要並更新「最新健康狀態.md」。每次上傳前會檢查檔案位置和分享權限，完成後比對檔案內容。</p>
+<p>上傳的摘要可能包含睡眠、心率、心率變異度、壓力、活動及趨勢。原始資料庫、備份和登入憑證保存在本機。</p>
+<p><a href="privacy.html">隱私權政策</a></p>
+</main>
+</body>
+</html>
